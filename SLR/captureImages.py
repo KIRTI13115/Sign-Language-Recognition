@@ -6,6 +6,8 @@ from flask import request
 from flask import jsonify
 from flask import Flask
 app = Flask(__name__)
+def dummy():
+    pass
 
 def get_model():
     global model
